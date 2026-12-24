@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- AVACrazyClimber's icon: a climber in red, arms up, hanging on the face of a tall tower of lit and dark
+       windows against a dusk sky, with a flowerpot tumbling down at them. The source of AppIcon.ico, AppIcon.png
+       and AppIcon.icns: run make-icons.sh after changing it. AppIcon-small.svg is the same picture with fewer,
+       heavier shapes, for 24 px and under. -->
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1c2a6a"/>
+      <stop offset="1" stop-color="#6a4aa8"/>
+    </linearGradient>
+    <linearGradient id="wall" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8a96b0"/>
+      <stop offset="1" stop-color="#5a6680"/>
+    </linearGradient>
+    <clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="52"/></clipPath>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="52" fill="url(#sky)"/>
+  <g clip-path="url(#tile)">
+    <!-- the tower, rising off the top of the tile -->
+    <rect x="56" y="0" width="144" height="256" fill="url(#wall)"/>
+    <g fill="#ffd45a">
+      <rect x="68" y="20" width="28" height="30" rx="2"/><rect x="142" y="20" width="28" height="30" rx="2" fill="#1a2040"/>
+      <rect x="105" y="20" width="28" height="30" rx="2"/>
+      <rect x="68" y="66" width="28" height="30" rx="2" fill="#1a2040"/><rect x="105" y="66" width="28" height="30" rx="2"/>
+      <rect x="142" y="66" width="28" height="30" rx="2"/>
+      <rect x="68" y="112" width="28" height="30" rx="2"/><rect x="105" y="112" width="28" height="30" rx="2" fill="#1a2040"/>
+      <rect x="142" y="112" width="28" height="30" rx="2"/>
+      <rect x="68" y="158" width="28" height="30" rx="2"/><rect x="105" y="158" width="28" height="30" rx="2"/>
+      <rect x="142" y="158" width="28" height="30" rx="2" fill="#1a2040"/>
+      <rect x="68" y="204" width="28" height="30" rx="2" fill="#1a2040"/><rect x="105" y="204" width="28" height="30" rx="2"/>
+      <rect x="142" y="204" width="28" height="30" rx="2"/>
+    </g>
+    <path d="M56 0 V256 M200 0 V256" stroke="#2a3050" stroke-width="4"/>
+  </g>
+  <!-- the climber: head, body, arms up to a ledge, legs braced -->
+  <g stroke="#2a1018" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M110 150 L104 112 M146 150 L152 112" stroke="#e8343a" stroke-width="11" fill="none"/>
+    <path d="M114 182 L104 216 M142 182 L150 214" stroke="#2a3a9a" stroke-width="12" fill="none"/>
+    <rect x="110" y="146" width="36" height="42" rx="10" fill="#e8343a" stroke-width="3"/>
+    <circle cx="128" cy="134" r="13" fill="#f4c49a" stroke-width="3"/>
+  </g>
+  <!-- the flowerpot falling, with motion lines -->
+  <path d="M176 28 V44 M188 24 V40" stroke="#ffffff" stroke-opacity="0.8" stroke-width="3" stroke-linecap="round"/>
+  <path d="M168 54 H206 L200 84 H174 Z" fill="#d8743a" stroke="#3a1a10" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M187 54 C180 42 172 44 170 40 M187 54 C192 42 202 42 204 38" stroke="#3aa84a" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <rect x="8.5" y="8.5" width="239" height="239" rx="51.5" fill="none" stroke="#2a2050" stroke-opacity="0.6" stroke-width="5"/>
+</svg>
